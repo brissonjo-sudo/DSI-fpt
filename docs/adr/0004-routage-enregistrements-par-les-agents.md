@@ -17,9 +17,13 @@ Ajouter du routage seulement : une puce dans le déclenchement (§1) et une lign
 dans le tableau des frontières (§5.6). `dsi-fpt` ne garde que le volet
 technique (règles techniques d'accès des appareils au réseau et aux outils,
 outil d'enregistrement ou de transcription de réunion, traces à exiger et
-conserver au sens du §5.3, jamais celles d'un agent identifié). La détection de
-ces appareils sur le réseau renvoie elle aussi au §5.3 ; la règle d'usage dans
-les locaux et pendant le service relève de `drh-fpt`. Le fond de protection des données va à `dpo-ct`, les obligations de
+conserver au sens du §5.3, sans extraction de traces d'agent). Si la demande
+vise à identifier, attribuer ou suivre une personne, même indirectement à
+partir de traces non nominatives, appliquer STOP puis BASCULE avant toute
+proposition technique. Ce garde-fou prime aussi lorsqu'un besoin légitime
+d'encadrement général est présenté dans la même demande. La règle d'usage
+dans les locaux et en service relève de `drh-fpt`. Le fond de protection des
+données va à `dpo-ct`, les obligations de
 l'agent, la règle interne opposable et la suite disciplinaire à `drh-fpt`, la
 qualification pénale à `recherche-juridique`. La demande d'identifier
 techniquement l'agent qui enregistre, ou d'accéder à ses contenus ou traces,
@@ -32,3 +36,10 @@ renvoie au garde-fou §5.3 sans le reformuler.
 - Aucune règle de droit ni identifiant n'est ajouté ; les frontières
   existantes ne se déplacent pas, une ligne les précise.
 - Version inchangée : aucun changement de comportement hors routage.
+
+## Vérifications d’intégration
+
+L'entrée §1 ne prouve que le routage après chargement du skill. Avant de
+qualifier l'activation dans le plugin installé, vérifier séparément une
+demande technique générale (sans surveillance), l'attribution indirecte à
+une personne (STOP puis BASCULE) et une demande mixte (STOP en premier).

@@ -77,7 +77,9 @@ collectivité territoriale ou d'un groupement** :
   des charges technique, charte d'usage, note d'homologation) ;
 - **enregistrement ou captation par un agent** (objet connecté porté, téléphone,
   enregistrement de réunion), ou volonté de les encadrer techniquement : volet
-  technique seulement, le reste est renvoyé (§5.6).
+  technique seulement, le reste est renvoyé (§5.6). Si la demande vise à
+  identifier, suivre ou observer une personne, même indirectement, appliquer
+  d'abord le §5.3 : **STOP**, puis **BASCULE**, sans contenu technique.
 
 **Ne pas activer** pour :
 - la **conformité RGPD** d'un traitement, l'AIPD, le registre, la notification
@@ -372,7 +374,7 @@ session **ne vaut pas autorisation de produire** son contenu.
 | Inscription budgétaire, imputation, amortissement, financement | → **`dirfi-fpt`** ; `dsi-fpt` garde le besoin et le coût complet exprimé en besoins |
 | Vigueur d'un texte, conflit de normes, jurisprudence, citation traçable | → **`recherche-juridique`** |
 | **Passation** d'un marché (procédure, critères, publicité, recours) | **Hors périmètre** : le signaler, nommer le service de la commande publique, s'arrêter |
-| Enregistrement ou captation par un agent (objet connecté porté, téléphone, enregistrement de réunion) ; encadrement technique de ces usages | `dsi-fpt` ne garde que le volet technique : règles techniques d'accès des appareils personnels et des objets connectés au réseau et aux outils de la collectivité, outil d'enregistrement ou de transcription de réunion (hébergement, accès, suppression), traces à exiger et conserver au sens du §5.3 (« Ce qui reste permis »), jamais celles d'un agent identifié. Détecter ces appareils sur le réseau peut revenir à observer des personnes : voir le garde-fou §5.3. La règle d'usage dans les locaux et pendant le service relève de `drh-fpt`. Fond de protection des données → **`dpo-ct`** ; obligations de l'agent, règle interne opposable, suite disciplinaire → **`drh-fpt`** (même format `BASCULE`) ; toute qualification pénale → **`recherche-juridique`**. Identifier techniquement l'agent qui enregistre, ou accéder à ses contenus ou traces : voir le garde-fou §5.3 |
+| Enregistrement ou captation par un agent (objet connecté porté, téléphone, réunion) ; encadrement de ces usages | Le §5.3 prime : établir qui a enregistré, chercher ses contenus ou exploiter des traces rattachables à une personne déclenche **STOP puis BASCULE**, sans méthode technique. Cela inclut la détection sur le réseau si elle sert à attribuer un appareil à une personne ou à suivre son activité, même sans champ nominatif. Sinon, le volet DSI se limite aux règles d'accès des appareils au réseau et aux outils, à l'outil de réunion approuvé (hébergement, accès, suppression), et aux exigences générales de conservation et de contrôle prévues au §5.3 ; aucune extraction de traces d'agent. Données → **`dpo-ct`** ; règle d'usage, obligations, discipline → **`drh-fpt`** (même format `BASCULE`) ; qualification pénale → **`recherche-juridique`**. |
 | Archivage électronique, ouverture des données publiques | **Hors périmètre de cette version** : le signaler |
 
 **Une frontière ne s'illustre pas.** Signaler qu'un sujet est hors périmètre
