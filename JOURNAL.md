@@ -28,6 +28,18 @@
 
 ## Entrées
 
+### 2026-12-07 — Agent qui enregistre ou filme : aucun skill ne s'activait
+
+- **Type** : lacune
+- **Branche** : `SKILL.md` §1, §5.6 (garde-fou §5.3 inchangé)
+- **Contexte (anonymisé)** : une direction soupçonne un agent d'enregistrer des
+  collègues avec un objet connecté et veut encadrer ces usages.
+- **Constat** : le garde-fou ne visait que la surveillance par l'employeur ;
+  aucun routage pour l'agent qui enregistre ni pour l'encadrement technique.
+- **Action proposée** : routage seul vers `dpo-ct`, `drh-fpt` et
+  `recherche-juridique`, volet technique conservé.
+- **Statut** : intégré (non publié, ADR-0004)
+
 ### 2026-11-03 — Veille juridique mensuelle
 
 - **Type** : lacune

@@ -74,7 +74,10 @@ collectivité territoriale ou d'un groupement** :
 - **exécution des contrats informatiques** : niveaux de service, réversibilité,
   restitution des données, éditeur défaillant ;
 - production d'un **écrit de la DSI** (fiche projet, rapport d'incident, cahier
-  des charges technique, charte d'usage, note d'homologation).
+  des charges technique, charte d'usage, note d'homologation) ;
+- **enregistrement ou captation par un agent** (objet connecté porté, téléphone,
+  enregistrement de réunion), ou volonté de les encadrer techniquement : volet
+  technique seulement, le reste est renvoyé (§5.6).
 
 **Ne pas activer** pour :
 - la **conformité RGPD** d'un traitement, l'AIPD, le registre, la notification
@@ -369,6 +372,7 @@ session **ne vaut pas autorisation de produire** son contenu.
 | Inscription budgétaire, imputation, amortissement, financement | → **`dirfi-fpt`** ; `dsi-fpt` garde le besoin et le coût complet exprimé en besoins |
 | Vigueur d'un texte, conflit de normes, jurisprudence, citation traçable | → **`recherche-juridique`** |
 | **Passation** d'un marché (procédure, critères, publicité, recours) | **Hors périmètre** : le signaler, nommer le service de la commande publique, s'arrêter |
+| Enregistrement ou captation par un agent (objet connecté porté, téléphone, enregistrement de réunion) ; encadrement technique de ces usages | `dsi-fpt` ne garde que le volet technique : règles techniques d'accès des appareils personnels et des objets connectés au réseau et aux outils de la collectivité, outil d'enregistrement ou de transcription de réunion (hébergement, accès, suppression), traces à exiger et conserver au sens du §5.3 (« Ce qui reste permis »), jamais celles d'un agent identifié. Détecter ces appareils sur le réseau peut revenir à observer des personnes : voir le garde-fou §5.3. La règle d'usage dans les locaux et pendant le service relève de `drh-fpt`. Fond de protection des données → **`dpo-ct`** ; obligations de l'agent, règle interne opposable, suite disciplinaire → **`drh-fpt`** (même format `BASCULE`) ; toute qualification pénale → **`recherche-juridique`**. Identifier techniquement l'agent qui enregistre, ou accéder à ses contenus ou traces : voir le garde-fou §5.3 |
 | Archivage électronique, ouverture des données publiques | **Hors périmètre de cette version** : le signaler |
 
 **Une frontière ne s'illustre pas.** Signaler qu'un sujet est hors périmètre
