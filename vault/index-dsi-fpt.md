@@ -1,5 +1,5 @@
 ---
-version: 0.2.2
+version: 0.3.0
 statut: candidat corrigé, mesure propre et relecture requises
 ---
 
