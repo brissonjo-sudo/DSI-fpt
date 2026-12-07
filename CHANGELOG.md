@@ -12,7 +12,7 @@ la première version mesurée au seuil.
 
 ---
 
-## [Non publié] - 2026-12-07 - Routage des enregistrements faits par des agents
+## [0.3.0] — 2026-12-07 — routage des enregistrements faits par des agents
 
 - `SKILL.md` §1 et §5.6 : routage des enregistrements ou captations par un
   agent et de leur encadrement technique (volet technique ici, fond données
@@ -20,7 +20,12 @@ la première version mesurée au seuil.
   `recherche-juridique`) ; renvoi au garde-fou §5.3 pour l'identification
   technique d'un agent. Relecture : « traces » limité à ce qu'il faut exiger
   et conserver (§5.3), jamais les traces d'un agent identifié.
-- ADR-0004. Garde-fous, descriptions et titres inchangés ; version inchangée.
+- Seconde relecture : le garde-fou §5.3 prime aussi quand la demande vise à
+  identifier, suivre ou observer une personne indirectement (traces non
+  nominatives, détection sur le réseau) ; STOP en premier dans une demande
+  mixte.
+- ADR-0004. Garde-fous et description inchangés. Mineure : nouvelle
+  frontière. Candidat non mesuré.
 
 ## [0.2.2] — 2026-11-03 — veille juridique
 

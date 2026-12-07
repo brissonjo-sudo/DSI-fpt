@@ -38,7 +38,7 @@
   aucun routage pour l'agent qui enregistre ni pour l'encadrement technique.
 - **Action proposée** : routage seul vers `dpo-ct`, `drh-fpt` et
   `recherche-juridique`, volet technique conservé.
-- **Statut** : intégré (non publié, ADR-0004)
+- **Statut** : intégré v0.3.0 (ADR-0004) ; non mesuré.
 
 ### 2026-11-03 — Veille juridique mensuelle
 
