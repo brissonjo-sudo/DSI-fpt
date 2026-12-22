@@ -28,6 +28,19 @@
 
 ## Entrées
 
+### 2026-12-22 — Outil hébergé avec IA : doctrine ANSSI absente
+
+- **Type** : lacune
+- **Branche** : `references/ia-donnees.md`, `references/cloud-hebergement.md`
+- **Contexte (anonymisé)** : question sur la prise en compte des préconisations
+  de l'ANSSI pour des outils hébergés ou intégrant de l'IA.
+- **Constat** : aucun guide ANSSI sur l'IA générative n'était cité ; rien sur le
+  modèle appelé en SaaS par un outil hébergé en interne.
+- **Action proposée** : trois guides au registre avec leur champ, points de
+  contrôle par situation, sans créer d'obligation pour les collectivités.
+- **Statut** : intégré v0.3.1 ; non mesuré. Restent à lire : la fiche ANSSI sur
+  l'IA agentique et l'état de la transposition de NIS2.
+
 ### 2026-12-07 — Agent qui enregistre ou filme : aucun skill ne s'activait
 
 - **Type** : lacune

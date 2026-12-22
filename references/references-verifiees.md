@@ -214,7 +214,8 @@
 > **Doctrine d'appui : non normative, sauf texte contraire cité.** Versions et
 > dates de publication : cache de maintenance du seul dépôt source, hors
 > paquet runtime ; ne pas le charger. Lus le 2026-10-05 sur les sites
-> officiels (détail et URL : `docs/socle/lot-4-doctrine.md`).
+> officiels, le 2026-12-22 pour les guides IA générative et hébergement cloud
+> (détail et URL : `docs/socle/lot-4-doctrine.md`).
 
 ### 15.1 Référentiels rendus obligatoires par un texte
 
@@ -241,3 +242,6 @@
 | Guide sur les obligations et responsabilités des collectivités en cybersécurité | Cybermalveillance.gouv.fr et CNIL | vérifié (titre) ; ⚠️ date non lue | Informe, ne crée pas d'obligation |
 | Guide de sensibilisation au RGPD pour les collectivités | CNIL | vérifié (titre) ; ⚠️ date non lue | Périmètre `dpo-ct` |
 | Kit d'exercice de crise cyber pour les collectivités | ANSSI | vérifié (existence) | Outil d'entraînement, emploi libre |
+| Recommandations de sécurité pour un système d'IA générative (ANSSI-PA-102) | ANSSI | vérifié | Bonne pratique ; à sélectionner selon l'analyse de risque. **Le guide écarte la protection des données personnelles de son champ** : volet `dpo-ct` |
+| Recommandations de sécurité pour un système d'IA générative à enrichissement contextuel, RAG (ANSSI-PA-119) | ANSSI | vérifié | Bonne pratique : le guide se dit sans caractère normatif, sauf disposition réglementaire contraire ; ses recommandations ne s'appliquent pas en bloc |
+| Recommandations pour l'hébergement dans le cloud des systèmes d'information sensibles | ANSSI | vérifié | **Visent la diffusion restreinte, les SI sensibles relevant de la doctrine cloud de l'État, ceux des OIV et des OSE, et les SIIV** ; ne citent pas les collectivités. Ne pas les transposer à un SI ordinaire de collectivité |

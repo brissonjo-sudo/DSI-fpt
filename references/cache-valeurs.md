@@ -87,6 +87,9 @@
 | Catalogue des offres qualifiées : édition du 15 septembre 2026, mise à jour au moins mensuelle | ANSSI |
 | EBIOS Risk Manager : version 1.5, septembre 2024 | ANSSI |
 | Guide d'hygiène informatique : version 2.0, septembre 2017 | ANSSI |
+| IA générative, ANSSI-PA-102 : version 1.0, 29 avril 2024 (lu le 2026-12-22) | ANSSI |
+| IA générative avec RAG, ANSSI-PA-119 : version 1.0, 13 octobre 2026 (lu le 2026-12-22) | ANSSI |
+| Hébergement cloud des SI sensibles : version 1.0, juillet 2024 (lu le 2026-12-22) | ANSSI |
 | Doctrine « cloud au centre » : circulaire n° 6404/SG du 31 mai 2023 (via WebFetch) | Légifrance |
 
 ## Valeurs non trouvées (à rechercher)
