@@ -99,6 +99,32 @@ du service et restitution des éléments utiles. Dépendances d'hébergement →
 `references/contrats-prestataires.md`. Ces contrôles sont des bonnes
 pratiques ; ne pas les présenter comme une liste d'obligations réglementaires.
 
+### Sécurité : doctrine ANSSI d'appui
+
+Deux guides ANSSI du registre (`references/references-verifiees.md` §15.2)
+servent d'appui : ANSSI-PA-102 pour un système d'IA générative, ANSSI-PA-119
+pour un système qui interroge un corpus documentaire (RAG). Ce sont des
+**bonnes pratiques, pas des obligations** ; les choisir d'après l'analyse de
+risque, sans les appliquer en bloc. PA-102 écarte la protection des données
+personnelles de son champ : suivre un guide ANSSI ne règle pas ce volet, qui
+reste à `dpo-ct`.
+
+| Situation | Points de contrôle technique | Recommandations |
+|---|---|---|
+| Tout projet | Analyse de risque au plus tôt, refaite à chaque évolution significative ; tests de sécurité avant la production ; procédure sans IA en cas de panne ou de réponses incohérentes | PA-102 R2, R15, R23 ; PA-119 R1 |
+| Assistant relié à des documents internes | Corpus limité à la mission ; droits effectifs de l'utilisateur contrôlés à chaque requête et testés avec des comptes différents ; connecteurs et indexation automatique restreints | PA-119 R4, R7, R8 |
+| Système relié à un corpus, en service | Tests réguliers de qualité, de robustesse et de sécurité, avec seuils d'acceptation et suivi des dérives ; si le niveau de sécurité attendu le justifie, tests automatisés à chaque changement de modèle, de corpus, de paramètres de récupération ou de composant | PA-119 R5, R5+ |
+| Outil d'IA connecté aux applications métier (messagerie, documents) | Revue des droits d'accès de l'outil dès l'activation, puis régulièrement (le guide cite l'exemple d'une revue mensuelle), car une mise à jour peut les modifier | PA-102 R35 |
+| Outil capable d'agir sur le SI | Réponses traitées comme non fiables ; actions autorisées limitées ; pas d'action critique automatisée ; approbation indépendante du modèle pour une action sensible | PA-102 R9, R27 ; PA-119 R2, R3, R3+ |
+| Modèle fourni en SaaS | Catégories de données admises ; localisation, conservation, réutilisation, accès du prestataire, effacement et réversibilité encadrés | PA-119 R12 |
+| Service d'IA grand public sur Internet | Aucune donnée sensible de l'entité dans les requêtes ; le guide y range les données personnelles | PA-102 R34 |
+| Service d'IA ouvert au public | Authentification préalable, analyse des requêtes, contrôle des réponses avant envoi, protection de l'historique | PA-102 R33 |
+| Outil développé avec l'aide d'une IA | Code généré contrôlé, ni exécuté ni versé automatiquement ; prudence renforcée sur authentification, droits d'accès et données sensibles | PA-102 R30, R31, R32 |
+
+Les numéros servent à retrouver le passage. Relire le guide dans la session
+(liens officiels au registre) avant de le citer comme source. Choix d'hébergement →
+`references/cloud-hebergement.md`.
+
 ### Gouvernance et évaluation
 
 Désigner le propriétaire métier des données et le responsable de qualité ;
@@ -168,6 +194,8 @@ un cache ne vaut une vérification de session.
 - Confondre l'AIPD et l'analyse d'impact sur les droits fondamentaux.
 - Assimiler toutes les décisions algorithmisées à une même obligation.
 - Inventer le seuil de publication ou recopier un calendrier ancien.
+- Présenter une recommandation ANSSI sur l'IA comme une obligation, ou son
+  application comme une preuve de conformité des données.
 - Mesurer ou surveiller les personnes avec l'IA : garde-fou surveillance
   avant tout contenu technique et bascules de `SKILL.md`.
 - Une divulgation suspecte via l'assistant relève d'abord du garde-fou
@@ -221,6 +249,8 @@ fiabilité ni source de droit.
 - Calendrier, actes modificatifs et seuils vérifiés ou réservés ?
 - Données admises, fournisseur, hébergement et conditions d'arrêt documentés ?
 - Contrôle humain et reprise démontrés, erreurs recensées sur cas fictifs ?
+- Guides ANSSI choisis selon l'analyse de risque, présentés en bonne pratique ?
+- Tests réguliers et revue des droits de l'outil prévus, avec un responsable ?
 - Transparence sur décision et publication générale distinguées ?
 - Obligation, doctrine et collectivité distinctes ; aucun contenu d'État importé ?
 - Provenance datée visible, aucune auto-attestation de lecture de session ?

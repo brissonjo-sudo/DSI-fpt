@@ -12,6 +12,22 @@ la première version mesurée au seuil.
 
 ---
 
+## [0.3.1] — 2026-12-22 — doctrine ANSSI sur l'IA générative et son hébergement
+
+- Registre §15.2 : trois guides ANSSI lus à la source, non normatifs
+  (ANSSI-PA-102, ANSSI-PA-119, hébergement cloud des SI sensibles), avec leur
+  champ ; détail dans `docs/socle/lot-4-doctrine.md`, versions dans le cache.
+- `references/ia-donnees.md` §5 : points de contrôle par situation (documents
+  internes, actions sur le SI, modèle en SaaS, service grand public, outil
+  développé avec une IA) ; piège et contrôle ajoutés.
+- Relecture : liens officiels des trois guides au registre livré ; contrôles
+  dans la durée ajoutés (tests réguliers, PA-119 R5 et R5+ ; revue des droits
+  de l'outil, PA-102 R35).
+- `references/cloud-hebergement.md` §5 : hébergement d'un système d'IA ;
+  SecNumCloud reste une préconisation, pas une obligation d'achat.
+- Garde-fous, frontières et description inchangés. Revue partielle du socle :
+  la date de dernière revue ne change pas. Candidat non mesuré.
+
 ## [0.3.0] — 2026-12-07 — routage des enregistrements faits par des agents
 
 - `SKILL.md` §1 et §5.6 : routage des enregistrements ou captations par un

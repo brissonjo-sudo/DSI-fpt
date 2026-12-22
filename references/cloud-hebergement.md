@@ -95,6 +95,27 @@ La qualification apporte une preuve délimitée, pas une garantie de sécurité
 du service complet : configuration, identité, terminal, intégration et
 exploitation de la collectivité restent à examiner.
 
+### Hébergement d'un système d'IA
+
+Identifier **pour chaque composant** (modèle, base documentaire, journaux,
+interface) le mode d'hébergement, l'opérateur, la localisation et les données
+traitées. La requête, les extraits de documents et la réponse sont traités là
+où s'exécute le modèle : un outil hébergé en interne qui appelle un modèle en
+SaaS envoie ces éléments au fournisseur.
+
+En doctrine d'appui, l'ANSSI recommande de privilégier une offre qualifiée
+SecNumCloud pour un système d'IA déployé dans un cloud public quand les données
+sont sensibles, l'impact sur le métier critique ou les utilisateurs non dignes
+de confiance (ANSSI-PA-102, R14) ; pour un système relié à un corpus, quand
+l'analyse de risque le justifie (ANSSI-PA-119, R11). C'est une **préconisation,
+pas une obligation d'achat** pour une collectivité, et la qualification ne
+dispense pas de sécuriser le système déployé.
+
+Les recommandations ANSSI sur l'hébergement cloud des SI **sensibles** ont un
+champ propre, consigné dans `references/references-verifiees.md` §15.2 : ne pas
+les transposer à un SI ordinaire de collectivité. Usage, actions et accès aux
+documents → `references/ia-donnees.md`.
+
 ### Localisation et maîtrise
 
 Séparer localisation physique, acteurs d'exploitation, accès techniques,
@@ -182,6 +203,8 @@ Les points de fond des données personnelles restent à `dpo-ct`.
 - Déduire une obligation SecNumCloud de son référentiel de qualification.
 - Confondre fournisseur qualifié, offre qualifiée et service de la collectivité sécurisé.
 - Assimiler candidature à une qualification obtenue.
+- Croire qu'un outil d'IA hébergé en interne garde tout en interne alors que
+  son modèle est appelé en SaaS.
 - Confondre stockage localisé et maîtrise de tous les accès.
 - Déduire le droit des données de la nationalité du fournisseur.
 - Traiter une réplication fournie par le cloud comme une sauvegarde indépendante.
