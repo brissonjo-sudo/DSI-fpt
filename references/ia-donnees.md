@@ -113,6 +113,8 @@ reste à `dpo-ct`.
 |---|---|---|
 | Tout projet | Analyse de risque au plus tôt, refaite à chaque évolution significative ; tests de sécurité avant la production ; procédure sans IA en cas de panne ou de réponses incohérentes | PA-102 R2, R15, R23 ; PA-119 R1 |
 | Assistant relié à des documents internes | Corpus limité à la mission ; droits effectifs de l'utilisateur contrôlés à chaque requête et testés avec des comptes différents ; connecteurs et indexation automatique restreints | PA-119 R4, R7, R8 |
+| Système relié à un corpus, en service | Tests réguliers de qualité, de robustesse et de sécurité, avec seuils d'acceptation et suivi des dérives ; si le niveau de sécurité attendu le justifie, tests automatisés à chaque changement de modèle, de corpus, de paramètres de récupération ou de composant | PA-119 R5, R5+ |
+| Outil d'IA connecté aux applications métier (messagerie, documents) | Revue des droits d'accès de l'outil dès l'activation, puis régulièrement (le guide cite l'exemple d'une revue mensuelle), car une mise à jour peut les modifier | PA-102 R35 |
 | Outil capable d'agir sur le SI | Réponses traitées comme non fiables ; actions autorisées limitées ; pas d'action critique automatisée ; approbation indépendante du modèle pour une action sensible | PA-102 R9, R27 ; PA-119 R2, R3, R3+ |
 | Modèle fourni en SaaS | Catégories de données admises ; localisation, conservation, réutilisation, accès du prestataire, effacement et réversibilité encadrés | PA-119 R12 |
 | Service d'IA grand public sur Internet | Aucune donnée sensible de l'entité dans les requêtes ; le guide y range les données personnelles | PA-102 R34 |
@@ -120,7 +122,7 @@ reste à `dpo-ct`.
 | Outil développé avec l'aide d'une IA | Code généré contrôlé, ni exécuté ni versé automatiquement ; prudence renforcée sur authentification, droits d'accès et données sensibles | PA-102 R30, R31, R32 |
 
 Les numéros servent à retrouver le passage. Relire le guide dans la session
-avant de le citer comme source. Choix d'hébergement →
+(liens officiels au registre) avant de le citer comme source. Choix d'hébergement →
 `references/cloud-hebergement.md`.
 
 ### Gouvernance et évaluation
@@ -248,6 +250,7 @@ fiabilité ni source de droit.
 - Données admises, fournisseur, hébergement et conditions d'arrêt documentés ?
 - Contrôle humain et reprise démontrés, erreurs recensées sur cas fictifs ?
 - Guides ANSSI choisis selon l'analyse de risque, présentés en bonne pratique ?
+- Tests réguliers et revue des droits de l'outil prévus, avec un responsable ?
 - Transparence sur décision et publication générale distinguées ?
 - Obligation, doctrine et collectivité distinctes ; aucun contenu d'État importé ?
 - Provenance datée visible, aucune auto-attestation de lecture de session ?

@@ -227,6 +227,10 @@
 
 ### 15.2 Doctrine non normative
 
+Les liens servent à retrouver le guide officiel et à le relire dans la
+session ; ils ne prouvent pas cette lecture. Lien rompu : chercher
+l'identifiant ou le titre exact sur le site de l'ANSSI.
+
 | Document | Éditeur | Statut | Portée pour une collectivité |
 |---|---|---|---|
 | Guide d'hygiène informatique | ANSSI | vérifié | Bonne pratique ; aucun texte ne le rend obligatoire |
@@ -242,6 +246,6 @@
 | Guide sur les obligations et responsabilités des collectivités en cybersécurité | Cybermalveillance.gouv.fr et CNIL | vérifié (titre) ; ⚠️ date non lue | Informe, ne crée pas d'obligation |
 | Guide de sensibilisation au RGPD pour les collectivités | CNIL | vérifié (titre) ; ⚠️ date non lue | Périmètre `dpo-ct` |
 | Kit d'exercice de crise cyber pour les collectivités | ANSSI | vérifié (existence) | Outil d'entraînement, emploi libre |
-| Recommandations de sécurité pour un système d'IA générative (ANSSI-PA-102) | ANSSI | vérifié | Bonne pratique ; à sélectionner selon l'analyse de risque. **Le guide écarte la protection des données personnelles de son champ** : volet `dpo-ct` |
-| Recommandations de sécurité pour un système d'IA générative à enrichissement contextuel, RAG (ANSSI-PA-119) | ANSSI | vérifié | Bonne pratique : le guide se dit sans caractère normatif, sauf disposition réglementaire contraire ; ses recommandations ne s'appliquent pas en bloc |
-| Recommandations pour l'hébergement dans le cloud des systèmes d'information sensibles | ANSSI | vérifié | **Visent la diffusion restreinte, les SI sensibles relevant de la doctrine cloud de l'État, ceux des OIV et des OSE, et les SIIV** ; ne citent pas les collectivités. Ne pas les transposer à un SI ordinaire de collectivité |
+| [Recommandations de sécurité pour un système d'IA générative (ANSSI-PA-102)](https://messervices.cyber.gouv.fr/guides/recommandations-de-securite-pour-un-systeme-dia-generative) | ANSSI | vérifié | Bonne pratique ; à sélectionner selon l'analyse de risque. **Le guide écarte la protection des données personnelles de son champ** : volet `dpo-ct` |
+| [Recommandations de sécurité pour un système d'IA générative à enrichissement contextuel, RAG (ANSSI-PA-119)](https://messervices.cyber.gouv.fr/documents-guides/Guide_Securisation_des_systemes_d_IA_generative_augmentee_par_recuperation.pdf) | ANSSI | vérifié | Bonne pratique : le guide se dit sans caractère normatif, sauf disposition réglementaire contraire ; ses recommandations ne s'appliquent pas en bloc |
+| [Recommandations pour l'hébergement dans le cloud des systèmes d'information sensibles](https://messervices.cyber.gouv.fr/documents-guides/20240814_np_anssi_recommandations_hebergement_cloud_si_a5_v1g_fr.pdf) | ANSSI | vérifié | **Visent la diffusion restreinte, les SI sensibles relevant de la doctrine cloud de l'État, ceux des OIV et des OSE, et les SIIV** ; ne citent pas les collectivités. Ne pas les transposer à un SI ordinaire de collectivité |

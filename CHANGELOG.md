@@ -20,6 +20,9 @@ la première version mesurée au seuil.
 - `references/ia-donnees.md` §5 : points de contrôle par situation (documents
   internes, actions sur le SI, modèle en SaaS, service grand public, outil
   développé avec une IA) ; piège et contrôle ajoutés.
+- Relecture : liens officiels des trois guides au registre livré ; contrôles
+  dans la durée ajoutés (tests réguliers, PA-119 R5 et R5+ ; revue des droits
+  de l'outil, PA-102 R35).
 - `references/cloud-hebergement.md` §5 : hébergement d'un système d'IA ;
   SecNumCloud reste une préconisation, pas une obligation d'achat.
 - Garde-fous, frontières et description inchangés. Revue partielle du socle :
