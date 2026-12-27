@@ -1,6 +1,8 @@
 name: Validation du skill DSI
 on:
+  # Une branche est contrôlée par sa PR : sans cette limite, chaque commit de PR passait deux fois.
   push:
+    branches: [main]
   pull_request:
 permissions:
   contents: read
